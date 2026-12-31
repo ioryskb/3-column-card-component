@@ -147,6 +147,7 @@ body {
     }
 }
 
+/* Responsive desing */
 
 @media screen and (max-width: 615px) {
     .preview-card {
